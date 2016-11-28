@@ -1,7 +1,5 @@
 # Gallery
 
-> (folyamatban)
-
 ## Tartalom
 
 1. [Követelményanalízis](wiki/Követelményanalízis)
