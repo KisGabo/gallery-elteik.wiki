@@ -62,7 +62,7 @@ Az **adminisztrátor** ezen felül **adhat vagy elvehet moderátori jogot**.
   - Privát galériában néhány kép publikussá tehető
 * ~~Képek keresése személyek alapján~~
 
-#### Moderátorok általát elérhető funkciók
+#### Moderátorok által elérhető funkciók
 
 * Nem szalonképes publikus képek véglegesen priváttá állítása
 

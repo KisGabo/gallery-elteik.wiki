@@ -4,7 +4,7 @@
 
 * [**Git**](https://git-scm.com/) verziókezelő
 * [**Node.js**](https://nodejs.org) Javascript környezet
-* [**AdonisJS**]((http://adonisjs.com/) MVC keretrendszer
+* [**AdonisJS**](http://adonisjs.com/) MVC keretrendszer
 * [**Github**](https://github.com/) a projekt közzétételéhez
 
 ### Fejlesztőkörnyezet felállítása
