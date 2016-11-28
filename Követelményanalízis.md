@@ -45,6 +45,7 @@ Az **adminisztrátor** ezen felül **adhat vagy elvehet moderátori jogot**.
 * A galéria lehet publikus vagy privát
   - A láthatóság állítása esetén a képeinek láthatósága is módosul
 
+
 * Kép feltöltése galériába, kép módosítása, törlése
 * Több kép feltöltése egyszerre
   - egyenként

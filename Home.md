@@ -1,7 +1,8 @@
 # Gallery
 
-> Ez egy gyakorló projekt, beadandó feladat az ELTE Informatikai Karon, az Alkalmazások fejlesztése nevű tárgyból.
+> (folyamatban)
 
 ## Tartalom
 
 1. [Követelményanalízis](wiki/Követelményanalízis)
+2. [Tervezés](wiki/Tervezés)
