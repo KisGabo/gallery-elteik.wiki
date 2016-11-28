@@ -33,7 +33,7 @@ Az **adminisztrátor** ezen felül **adhat vagy elvehet moderátori jogot**.
 * Kulcsszavakhoz tartozó galériák és képek listázása
 * ~~Legtöbbet használt kulcsszavak listázása~~
 
-#### Bejelentkezett felhasználók által elérhető funkciók
+#### Tagok által elérhető funkciók
 
 * Saját galériák böngészése
 * Galéria létrehozása, módosítása, törlése
@@ -85,9 +85,19 @@ Az **adminisztrátor** ezen felül **adhat vagy elvehet moderátori jogot**.
 * **.zip fájl**: tömörített, több fájlt összefogó archívum
 * **exif adat**: képfájlokban lévő, a képre vonatkozó információk
 
-## 1.3. Szerepkörök
+## 1.3. Use-case modell
+
+### 1.3.1. Szerepkörök
 
 * **vendég**: nem regisztrált látogató, a publikus galériákat böngészheti
-* **felhasználó**: regisztrált és bejelentkezett látogató, aki saját galériáit menedzselheti, és kedvelhet képeket
+* **tag**: regisztrált és bejelentkezett látogató, aki saját galériáit menedzselheti, és kedvelhet képeket
 * **moderátor**: ellenőrzi a publikus képeket, és elrejtheti a nem megfelelőeket
 * **adminisztrátor**: moderátori jogot adhat vagy elvehet
+
+## 1.3.2. Use-case modell
+
+![Use-case diagram](images/usecase.png)
+
+### 1.3.3. Képfeltöltés menete
+
+![Képfeltöltés menete](images/story.png)
