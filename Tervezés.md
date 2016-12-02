@@ -31,8 +31,7 @@
 - `GET /user/:id` Tag adatlapja
 - `GET /user/:id/moderator` Moderátor jog adása vagy elvétele
 - `GET /usersettings` Felhasználói beállítások
-- `POST /usersettings` Felhasználói beállítások mentése  
-
+- `POST /usersettings` Felhasználói beállítások mentése
 
 - `GET /gallery` Galériák listázása
 - `GET /gallery/add` Új galéria hozzáadásának űrlapja
@@ -43,8 +42,7 @@
 - `GET /gallery/:id/delete` Galéria törlése
 - `GET /gallery/:id/upload` Képfeltöltő űrlap
 - `POST /gallery/:id/upload` Képfeltöltés
-- `GET /own` Tag saját gyűjteménye  
-
+- `GET /own` Tag saját gyűjteménye
 
 - `GET /image` Összes kép listázása
 - `GET /image/:id` Kép oldalának megtekintése
@@ -55,8 +53,7 @@
 - `GET /image/:id/force` Kép priváttá állítása moderátor által
 - `GET /image/:id/original` Kép eredeti változata (jpg)
 - `GET /image/:id/medium` Kép közepes méretű változata (jpg)
-- `GET /image/:id/thumb` Kép kisméretű változata (kép)  
-
+- `GET /image/:id/thumb` Kép kisméretű változata (kép)
 
 - `GET /keyword/:id/gallery` Kulcsszóhoz tartozó galériák listázása
 - `GET /keyword/:id/image` Kulcsszóhoz tartozó képek listázása
@@ -81,15 +78,19 @@
 
 ## 2.4. Osztálymodell
 
-### 2.4.1. Adatmodell
+### 2.4.1. Komponensdiagram (szerűség)
+
+![Komponensdiagram](images/component.png)
+
+### 2.4.2. Adatmodell
 
 ![Adatmodell](images/data.png)
 
-### 2.4.2. Adatbázismodell
+### 2.4.3. Adatbázismodell
 
 ![Adatbázismodell](images/database.png)
 
-### 2.4.3. Állapotdiagramok
+### 2.4.4. Állapotdiagramok
 
 **Kép láthatósága**
 
