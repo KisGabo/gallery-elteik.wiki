@@ -7,3 +7,4 @@
 3. [Implementáció](wiki/Implementáció)
 4. Tesztelés
 5. [Felhasználói dokumentáció](wiki/Felhasználói-dokumentáció)
+6. [Kliensoldali bővítések](wiki/Kliensoldali-bővítések)
