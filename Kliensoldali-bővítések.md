@@ -85,6 +85,10 @@ Galéria és kép módosításakor a kulcsszó mezőben a hozzáadott kulcsszava
 - `resources/views/forms/gallery.njk`
 - `resources/views/forms/image.njk`
 
+**Kulcsszavak hozzáadása az űrlapon:**
+
+![Kulcsszó hozzáadás](images/story2.png)
+
 ## Ajax login
 
 A _Login_ menüpontra kattintva megjelenik egy modal a login űrlappal. Sikeres vagy sikertelen bejelentkezés esetén nem történik átirányítás.
