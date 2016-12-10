@@ -44,7 +44,7 @@ SQLite használata esetén praktikus, ha valamivel belenézhetünk az adatbázis
 
 **A `master` branch**re mennek a fejlesztések folyamatosan. Ha új branch kell, innen kell indítani.
 
-**A `deploy` branch** egy [Herokun működő állapot](https://gallery-elteik.herokuapp.com/), a szükséges környezetfüggő módosításokkal. Ha a `master` megérett a közzétételre, akkor egy `merge master` történik.
+**A `deploy` branch** egy [Herokun működő állapot](https://gallery-elteik.herokuapp.com/), a szükséges környezetfüggő módosításokkal. Ha a `master` megérett a közzétételre, akkor egy ~~`merge master`~~ `rebase master` történik a `deploy` ágon.
 
 ## 3.2. Könyvtárstruktúra
 
